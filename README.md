@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" width="160" alt="A股行情助手"></p>
+
 # A股行情助手（AstrBot 插件）
 
 面向群聊和私聊的行情信息插件，覆盖 A 股大盘、自选股、价格/涨幅提醒、板块和定时简报。项目首版使用 Python + httpx 异步请求公开的东方财富行情接口，状态数据保存在 AstrBot 的 `data/plugin_data/astrbot_plugin_a_share/state.json`。
