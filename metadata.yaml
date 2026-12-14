@@ -1,0 +1,14 @@
+name: astrbot_plugin_a_share
+author: local-development
+version: "0.1.0"
+display_name: A股行情助手
+short_desc: A股大盘、自选、提醒、板块和定时简报。
+desc: >-
+  面向 AstrBot 群聊与私聊的 A 股行情助手，支持大盘速览、自选股自然语言管理、涨跌榜、价格与涨幅提醒、热门板块、涨跌停候选和定时简报。
+category: utility
+tags:
+  - A股
+  - 股票
+  - 行情
+  - 自选股
+astrbot_version: ">=4.30,<5"
